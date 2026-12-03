@@ -13,10 +13,17 @@
 [color]
 	ui = auto
 [core]
-	pager = less -X -F
+	pager = delta
+[interactive]
+  diffFilter = "delta --color-only"
+[delta]
+  navigate = true
+  side-by-side = true
+[merge]
+  conflictstyle = diff3
 [diff]
 	algorithm = histogram
-	colorMoved = plain
+	colorMoved = default
 	mnemonicPrefix = true
 	renames = true
 [push]
