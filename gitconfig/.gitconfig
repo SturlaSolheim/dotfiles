@@ -1,0 +1,34 @@
+[credential]
+	helper = 
+	helper = /usr/local/share/gcm-core/git-credential-manager
+[credential "https://dev.azure.com"]
+	useHttpPath = true
+[alias]
+	aliases = !git config --get-regexp \"alias.*\" | sed -e \"s/^alias.//\" -e \"s/ / = /\"
+	default-branch = default-branch = symbolic-ref refs/remotes/origin/HEAD --short | cut -d/ -f 2-
+	gitlog = log --graph --abbrev-commit --decorate --date=local --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ad)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --name-status
+	lg = "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>;%Creset' --abbrev-commit --date=relative"
+[branch]
+	autosetuprebase = always
+[color]
+	ui = auto
+[core]
+	pager = less -X -F
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+[push]
+	default = upstream
+[user]
+	email = sturla.solheim@skatteetaten.no
+	name = Sturla Solheim
+[credential "https://git.aurora.skead.no"]
+	provider = bitbucket
+[pull]
+	rebase = true
+[rebase]
+	autoStash = true
+[push]
+  autoSetupRemote = true
