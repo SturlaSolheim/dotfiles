@@ -6,6 +6,7 @@ alias rundev="mvn spring-boot:run -Dspring-boot.run.profiles=dev"
 alias dot="~/dotfiles/stow-dotfiles.sh"
 alias i="pickIntellij"
 alias src="source ~/.zshrc"
+alias grebase="git fetch origin master:master && git rebase master"
 
 # Jotta-cli
 alias j="jotta-cli"

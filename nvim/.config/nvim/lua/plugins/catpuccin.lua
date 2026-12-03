@@ -1,19 +1,15 @@
+-- ~/.config/nvim/lua/plugins/colorscheme.lua
 return {
   {
-    "catppuccin/nvim",
-    lazy = false,
-    name = "catppuccin",
-    priority = 1000,
-
+    "ellisonleao/gruvbox.nvim",
+    priority = 1000, -- load before all other start plugins
     config = function()
-      require("catppuccin").setup({
-        transparent_background = true,
-        float = {
-          transparent = true,
-          solid = true
-        }
+      require("gruvbox").setup({
+        contrast = "hard", -- can be "hard", "soft" or empty string
+        transparent_mode = true,
       })
-      vim.cmd.colorscheme "catppuccin-mocha"
-    end
-  }
+      vim.o.background = "dark" -- or "light"
+      vim.cmd.colorscheme("gruvbox")
+    end,
+  },
 }

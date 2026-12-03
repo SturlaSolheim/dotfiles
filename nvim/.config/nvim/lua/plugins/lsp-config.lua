@@ -9,32 +9,32 @@ return {
     "williamboman/mason-lspconfig.nvim",
     config = function()
       require("mason-lspconfig").setup({
-        ensure_installed = { "lua_ls", "gopls" }
+        ensure_installed = { "lua_ls" }
       })
     end
   },
   {
     "neovim/nvim-lspconfig",
     config = function()
-      local capabilities = require('cmp_nvim_lsp').default_capabilities()
+      -- local capabilities = require('cmp_nvim_lsp').default_capabilities()
 
       -- Use new vim.lsp.config API
-      vim.lsp.config('lua_ls', {
-        capabilities = capabilities
-      })
+      -- vim.lsp.config('lua_ls', {
+      --   capabilities = capabilities
+      -- })
 
-      vim.lsp.config('gopls', {
-        capabilities = capabilities,
-        settings = {
-          gopls = {
-            analyses = {
-              unusedparams = true,
-            },
-            staticcheck = true,
-            gofumpt = true,
-          },
-        },
-      })
+      -- vim.lsp.config('gopls', {
+      --   capabilities = capabilities,
+      --   settings = {
+      --     gopls = {
+      --       analyses = {
+      --         unusedparams = true,
+      --       },
+      --       staticcheck = true,
+      --       gofumpt = true,
+      --     },
+      --   },
+      -- })
 
 
       -- Configure diagnostics
