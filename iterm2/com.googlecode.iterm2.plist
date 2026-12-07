@@ -2321,13 +2321,13 @@
 				<key>Alpha Component</key>
 				<real>1</real>
 				<key>Blue Component</key>
-				<real>0.17255082726478577</real>
+				<real>0.7523762583732605</real>
 				<key>Color Space</key>
 				<string>Calibrated</string>
 				<key>Green Component</key>
-				<real>0.17254787683486938</real>
+				<real>0.7523762583732605</real>
 				<key>Red Component</key>
-				<real>0.17255303263664246</real>
+				<real>0.75237637758255005</real>
 			</dict>
 			<key>Cursor Color (Light)</key>
 			<dict>
@@ -2736,7 +2736,7 @@
 			<key>Silence Bell</key>
 			<false/>
 			<key>Smart Cursor Color (Dark)</key>
-			<true/>
+			<false/>
 			<key>Smart Cursor Color (Light)</key>
 			<false/>
 			<key>Space</key>
@@ -3834,6 +3834,10 @@
 	<key>TabStyleWithAutomaticOption</key>
 	<integer>1</integer>
 	<key>VisualIndicatorForEsc</key>
+	<false/>
+	<key>kCPKSelectionViewPreferredModeKey</key>
+	<integer>0</integer>
+	<key>kCPKSelectionViewShowHSBTextFieldsKey</key>
 	<false/>
 </dict>
 </plist>

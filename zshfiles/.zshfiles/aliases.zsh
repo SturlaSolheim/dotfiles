@@ -2,11 +2,13 @@ alias up="brew update && brew upgrade"
 alias ls="eza"
 alias vim="nvim"
 alias lg="lazygit"
-alias rundev="mvn spring-boot:run -Dspring-boot.run.profiles=dev"
 alias dot="~/dotfiles/stow-dotfiles.sh"
-alias i="pickIntellij"
 alias src="source ~/.zshrc"
+
+# Skatteetaten
 alias grebase="git fetch origin master:master && git rebase master"
+alias i="pickIntellij"
+alias rundev="mvn spring-boot:run -Dspring-boot.run.profiles=dev"
 
 # Jotta-cli
 alias j="jotta-cli"
