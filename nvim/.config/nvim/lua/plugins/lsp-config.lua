@@ -7,9 +7,31 @@ return {
   },
   {
     "williamboman/mason-lspconfig.nvim",
+    dependencies = {
+      {
+        "saghen/blink.cmp",
+        version = "1.*",
+        opts = {
+          enabled = function()
+            return vim.bo.filetype == "kotlin" and vim.bo.buftype == "" and vim.b.completion ~= false
+          end,
+          keymap = { preset = "default" },
+          cmdline = { enabled = false },
+          completion = {
+            list = { selection = { preselect = false, auto_insert = false } },
+            documentation = { auto_show = true },
+          },
+        },
+        opts_extend = { "sources.default" },
+      },
+    },
     config = function()
+      vim.lsp.config("kotlin_lsp", {
+        capabilities = require("blink.cmp").get_lsp_capabilities(),
+      })
+
       require("mason-lspconfig").setup({
-        ensure_installed = { "lua_ls" }
+        ensure_installed = { "lua_ls", "kotlin_lsp" }
       })
     end
   },

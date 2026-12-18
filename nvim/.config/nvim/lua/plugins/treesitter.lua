@@ -1,8 +1,8 @@
 return {
   {
     "nvim-treesitter/nvim-treesitter",
-    branch = "master",
-    main = "nvim-treesitter.configs",
+    branch = "main",
+    -- main = "nvim-treesitter.configs",
     build = ":TSUpdate",
     opts = {
       auto_install = true,
