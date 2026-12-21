@@ -5,7 +5,18 @@ return {
   config = function()
     local builtin = require('telescope.builtin')
     vim.keymap.set('n', '<leader>ff', function() builtin.find_files({no_ignore = true}) end, {})
-    vim.keymap.set('n', '<leader>fg', builtin.live_grep, {})
+    vim.keymap.set('n', '<leader>fg', function()
+      if vim.fn.executable('rg') == 0 then
+        vim.notify('Project grep requires ripgrep (rg)', vim.log.levels.ERROR)
+        return
+      end
+
+      local root = vim.fs.root(0, {
+        '.git', '_darcs', '.hg', '.bzr', '.svn', 'Makefile', 'package.json',
+      })
+
+      builtin.live_grep({ cwd = root or vim.fn.getcwd() })
+end, { desc = 'Grep project' })
     vim.keymap.set('n', '<leader>fb', builtin.buffers, {})
 
     -- =====================================================================
