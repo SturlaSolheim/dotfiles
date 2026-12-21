@@ -15,5 +15,6 @@ pickIntellij() {
   [[ -z "${selected_dir:-}" ]] && return 0
 
   cd "$PROJECTS_ROOT/$selected_dir" || return 1
-  idea .
+  # idea .
+  vim README.md
 }
