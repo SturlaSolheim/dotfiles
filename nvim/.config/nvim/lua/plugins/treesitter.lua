@@ -18,6 +18,7 @@ return {
         "java",
         "kotlin",
         "typescript",
+        "tsx",
         "json",
         "lua",
         "go",
