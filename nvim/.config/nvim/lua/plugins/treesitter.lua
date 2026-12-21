@@ -2,11 +2,16 @@ return {
   {
     "nvim-treesitter/nvim-treesitter",
     branch = "main",
-    -- main = "nvim-treesitter.configs",
+    lazy = false,
     build = ":TSUpdate",
-    opts = {
-      auto_install = true,
-      ensure_installed = {
+    config = function()
+      local treesitter = require("nvim-treesitter")
+
+      treesitter.setup({
+        install_dir = vim.fn.stdpath("data") .. "/site",
+      })
+
+      treesitter.install({
         "bash",
         "markdown",
         "markdown_inline",
@@ -24,9 +29,7 @@ return {
         "go",
         "gomod",
         "gowork",
-      },
-      highlight = { enable = true },
-      indent = { enable = true },
-    },
-  }
+      })
+    end,
+  },
 }

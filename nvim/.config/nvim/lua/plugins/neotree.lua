@@ -10,7 +10,7 @@ return {
   config = function()
     require("neo-tree").setup({
       window = {
-        auto_expand_width = true,
+        auto_expand_width = false,
         mappings = {
           ["l"] = "open",
           ["h"] = "close_node",
