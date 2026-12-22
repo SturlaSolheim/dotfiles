@@ -13,6 +13,8 @@ vim.opt.cursorline = true
 
 vim.api.nvim_create_autocmd("InsertLeave", { command = "silent! wall" })
 
+vim.keymap.set('n', '<leader>ed', '<cmd>Telescope diagnostics<cr>', { desc = 'Workspace diagnostics' })
+
 vim.opt.autochdir = true
 -- Navigate vim panes better
 vim.keymap.set('n', '<c-k>', ':wincmd k<CR>')

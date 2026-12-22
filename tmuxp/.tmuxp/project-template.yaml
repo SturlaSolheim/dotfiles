@@ -11,8 +11,8 @@ windows:
         shell_command:
           - vim README.md
       - shell_command:
-          - git status
+          - git pull
   - window_name: terminal
     panes:
       - shell_command:
-          - clear
+          - git diff
