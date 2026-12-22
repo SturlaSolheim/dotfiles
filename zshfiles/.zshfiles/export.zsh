@@ -16,3 +16,4 @@ fi
 export GIT_EDITOR=nvim
 export EDITOR=nvim
 export GHOSTTY_RESOURCES=~/.config/ghostty/themes
+export DISABLE_AUTO_TITLE='true'

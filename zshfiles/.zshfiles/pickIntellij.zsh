@@ -16,5 +16,6 @@ pickIntellij() {
 
   cd "$PROJECTS_ROOT/$selected_dir" || return 1
   # idea .
-  vim README.md
+  # vim README.md
+  tdev
 }

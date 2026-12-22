@@ -1,0 +1,18 @@
+session_name: ${SESSION_NAME}
+start_directory: ${PROJECT_DIR}
+windows:
+  - window_name: editor
+    focus: true
+    layout: main-vertical
+    options:
+      main-pane-width: 70%
+    panes:
+      - focus: true
+        shell_command:
+          - vim README.md
+      - shell_command:
+          - git status
+  - window_name: terminal
+    panes:
+      - shell_command:
+          - clear
